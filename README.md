@@ -2,8 +2,8 @@
 
 **Master repository consolidating a 4-part data analytics internship — from raw data to stakeholder-ready insight.**
 
-🔗 **Visual portfolio site:** [pasupuletiprasanna49.github.io/Prasanna-Pasupuleti-DataAnalyst-Internship-Portfolio](#) *(update once GitHub Pages is live)*
-🔗 **LinkedIn:** [linkedin.com/in/your-profile](#) *(add your URL)*
+🔗 **Visual portfolio site:** [pasupuletiprasanna49.github.io/Pasupuleti-Prasanna-DataAnalyst-Internship-Portfolio](https://pasupuletiprasanna49.github.io/Pasupuleti-Prasanna-DataAnalyst-Internship-Portfolio/)
+🔗 **LinkedIn:** [linkedin.com/in/pasupuleti-prasanna-1497b6340](https://www.linkedin.com/in/pasupuleti-prasanna-1497b6340/)
 
 ---
 
@@ -76,4 +76,4 @@ Prasanna-Pasupuleti-DataAnalyst-Internship-Portfolio/
 
 Aspiring data analyst with hands-on experience across the full analytics workflow — from raw data to stakeholder-ready insight. This internship portfolio reflects four projects built end-to-end: data wrangling, dashboarding, exploratory analysis, and statistical storytelling.
 
-📫 Reach out via [LinkedIn](#) or explore the individual project repositories linked above.
+📫 Reach out via [LinkedIn](https://www.linkedin.com/in/pasupuleti-prasanna-1497b6340/) or explore the individual project repositories linked above.
